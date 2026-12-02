@@ -1,5 +1,5 @@
 # Textos do site em português e inglês. Edite aqui e corra build.py.
-WA = "+258 82 155 1460"
+WA = "+258 84 51 51 460"
 
 PT = dict(
 lang="pt-MZ", root="", other_href="en/index.html", other_lang="en", other_name="EN",
