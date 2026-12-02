@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FRA Consultoria, EI</title>
+<meta name="description" content="FRA Consultoria, EI. Pesquisa académica, recolha e análise de dados, projectos sociais e imagem profissional. Maputo e Matola.">
+<link rel="alternate" hreflang="pt" href="index.html">
+<link rel="alternate" hreflang="en" href="en/index.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0e2a3b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="FRA Consultoria">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sóbrio, prático, local; uma consultoria pequena que fala claro.
+   IDEA: a brochura da FRA transformada em página; o triângulo pontilhado da marca como fio condutor.
+   PICTURE: grande triângulo azul com salpicos mostarda sobre a seta mostarda da capa.
+   COLOUR and TYPE: azul profundo #0e2a3b, mostarda #dcaa45, branco; Oswald nos títulos, Hanken Grotesk no texto.
+   LAYOUT: abertura, serviços, pacotes, trabalhos, processo, opiniões, contacto. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0a1d29);--ink:light-dark(#14222c,#eef2f5);--muted:light-dark(#4d5d68,#a9b7c1);
+--navy:#0e2a3b;--mus:#dcaa45;--mus-ink:light-dark(#8a6414,#e8bf63);
+--panel:light-dark(#f3f4f8,#12303f);--line:light-dark(#dfe3ea,#24485a);--wa:#1fa855}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+h1,h2,h3{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.2vw,54px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:22px;font-weight:500}
+p{margin:0 0 1em}a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(40px,5vw,76px) max(5vw,16px)}
+.intro{max-width:46em;color:var(--muted);margin-top:12px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--mus);outline-offset:3px}
+
+/* navegação */
+header{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff}
+.nav{display:flex;align-items:center;gap:10px 28px;flex-wrap:wrap;padding:10px max(5vw,16px);max-width:1240px;margin:0 auto}
+.brand{display:block;color:#fff;line-height:0}
+.brand svg{height:44px;width:auto}
+.nav nav{display:flex;gap:2px 20px;flex-wrap:wrap;margin-inline-start:auto}
+.nav nav a{text-decoration:none;font-size:15px;padding:10px 2px;color:#dfe7ec}
+.nav nav a:hover{color:var(--mus)}
+.nav nav a.lang{color:var(--mus);font-weight:700}
+
+/* abertura */
+.hero{background:var(--navy);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;align-items:center;min-height:min(76vh,600px)}
+.hero p.lead{font-size:19px;color:#d4dee5;max-width:34em;margin-top:18px}
+.hero .fig{position:relative;aspect-ratio:1/1;max-height:500px;justify-self:end;width:100%}
+.hero .fig svg{position:absolute;inset:0;width:100%;height:100%}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:6px;font:700 16px "Hanken Grotesk",sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.wa{background:var(--wa);color:#fff}.btn.wa:hover{background:#178c46}
+.btn.sec{border:2px solid #ffffff66;color:#fff;background:none}.btn.sec:hover{border-color:#fff}
+.place{font-size:15px;color:#b4c4cf;margin-top:22px}
+
+/* pilares */
+.pillars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:36px}
+.pillar{background:var(--panel);border-radius:10px;padding:clamp(22px,3vw,36px)}
+.pillar h3{color:var(--mus-ink);margin-bottom:6px}
+.pillar>p{color:var(--muted)}
+.svc{border-top:1px solid var(--line);padding:16px 0 4px}
+.svc h4{margin:0 0 4px;font-size:17px}
+.svc p{margin:0 0 10px;color:var(--muted);font-size:16px}
+.pledge{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:start;border-inline-start:6px solid var(--mus);padding:6px 0 6px 24px;max-width:860px;margin-top:48px}
+.pledge svg{width:44px;height:44px}
+
+/* pacotes */
+.alt{background:var(--panel)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0 18px}
+.tabs button{font:700 15px "Hanken Grotesk",sans-serif;min-height:44px;padding:0 18px;border-radius:6px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+table{width:100%;border-collapse:separate;border-spacing:0 8px;font-size:16px}
+th{font-family:Oswald,sans-serif;font-weight:500;font-size:17px;text-align:start;padding:10px 16px;background:var(--mus);color:#1b1404}
+th:first-child{border-radius:6px 0 0 6px}th:last-child{border-radius:0 6px 6px 0}
+td{background:var(--bg);padding:14px 16px;vertical-align:top}
+td:first-child{font-weight:700;border-radius:6px 0 0 6px;width:34%}td:last-child{border-radius:0 6px 6px 0}
+.note{font-size:15px;color:var(--muted);margin-top:10px;max-width:46em}
+
+/* trabalhos */
+.works{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px;margin-top:32px}
+.work{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--bg)}
+.work .thumb{aspect-ratio:4/3;background:var(--panel);display:grid;place-items:center}
+.work .thumb svg{width:46%;height:auto}
+.work .thumb img{width:100%;height:100%;object-fit:cover}
+.work div.t{padding:14px 18px 18px}
+.work h3{font-size:19px;margin-bottom:4px}
+.work p{margin:0;color:var(--muted);font-size:15px}
+.soon{display:inline-block;margin-top:10px;font-size:13px;font-weight:700;color:var(--mus-ink)}
+
+/* processo */
+.steps{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding-top:58px}
+.steps li::before{content:counter(s);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:50%;background:var(--navy);color:var(--mus);display:grid;place-items:center;font-family:Oswald,sans-serif;font-size:21px}
+.steps h3{font-size:19px;margin-bottom:6px}.steps p{color:var(--muted);font-size:16px}
+.pay{display:inline-flex;gap:16px;align-items:center;margin-top:28px;background:var(--panel);border-radius:8px;padding:14px 20px}
+.pay b{font-family:Oswald,sans-serif;font-weight:500;font-size:19px}
+.pay span{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700}
+
+/* opiniões */
+.fb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;margin-top:32px;align-items:start}
+.quotes{display:grid;gap:16px}
+.quote{background:var(--bg);border-radius:10px;padding:20px 22px}
+.quote .st{color:var(--mus-ink);letter-spacing:2px}
+.quote p{margin:8px 0}
+.quote small{color:var(--muted)}
+.empty{border:2px dashed var(--line);border-radius:10px;padding:26px;color:var(--muted)}
+form{background:var(--bg);border-radius:10px;padding:clamp(20px,3vw,32px);display:grid;gap:16px}
+form h3{font-size:22px}
+label{display:grid;gap:6px;font-weight:700;font-size:15px}
+input,select,textarea{font:16px "Hanken Grotesk",sans-serif;padding:11px 12px;border:1.5px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);min-height:46px}
+textarea{min-height:110px;resize:vertical}
+fieldset{border:0;padding:0;margin:0}
+legend{font-weight:700;font-size:15px;margin-bottom:6px}
+.stars{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:2px}
+.stars input{position:absolute;opacity:0;width:1px;height:1px}
+.stars label{font-size:30px;line-height:1;color:var(--line);cursor:pointer;padding:4px;display:block}
+.stars input:checked~label,.stars label:hover,.stars label:hover~label{color:var(--mus)}
+.stars input:focus-visible+label{outline:3px solid var(--mus)}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.chk input{min-height:0;width:20px;height:20px;margin-top:3px;flex:none}
+.err{color:#c0392b;font-size:15px;min-height:1.2em;margin:0}
+
+/* contacto */
+.contact{background:var(--mus);color:#1b1404}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.contact .btn.wa{margin-top:22px;min-height:56px;font-size:18px;padding:0 28px}
+.cards{display:grid;gap:12px}
+.card{background:#fffdf6;color:#1b1404;border-radius:8px;padding:16px 20px;display:grid;grid-template-columns:28px minmax(0,1fr);gap:14px;align-items:center;text-decoration:none}
+.card small{display:block;font-size:13px;color:#6b5a32}
+.card span{font-weight:700;overflow-wrap:anywhere}
+.card svg{width:26px;height:26px}
+footer{background:var(--navy);color:#b9c7d1;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center}
+footer svg{height:36px;width:auto;color:#fff}
+.float{position:fixed;right:18px;bottom:18px;z-index:9;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 6px 18px #0004}
+.float svg{width:30px;height:30px}
+
+@media (max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){
+ .hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0}
+ .hero .fig{order:-1;max-height:220px;justify-self:center;max-width:240px}
+ .pillars,.contact .wrap,.fb{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:600px){
+ header{position:static}
+ .nav nav{margin-inline-start:0;gap:0 14px;flex-wrap:nowrap;overflow-x:auto;width:100%}
+ .nav nav a{flex:none;font-size:14px}
+ .steps{grid-template-columns:minmax(0,1fr)}
+ .pledge{grid-template-columns:minmax(0,1fr)}
+ td:first-child{width:auto}
+ .works{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+ .work .thumb{aspect-ratio:16/10}
+ .work .thumb svg{width:34%}
+ .work div.t{padding:10px 12px 14px}
+ .work h3{font-size:16px}.work p{font-size:14px}
+ .pledge svg{width:36px;height:36px}
+ .band{padding-block:36px}
+ .stack thead{display:none}.stack tr{display:grid;padding-block:6px}
+ .stack td{display:block;padding:8px 14px;border-radius:0}
+ .stack td:first-child{border-radius:6px 6px 0 0;padding-bottom:0}.stack td:last-child{border-radius:0 0 6px 6px;color:var(--muted)}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="logo" viewBox="0 0 720 450">
+  <g font-family="Oswald, 'Arial Narrow', sans-serif" font-weight="600" font-size="82" transform="translate(76 445) rotate(-90)">
+   <text x="0" y="0" fill="currentColor" textLength="352" lengthAdjust="spacingAndGlyphs">CONSULTORIA</text>
+   <text x="362" y="0" fill="#e3a12f" textLength="83" lengthAdjust="spacingAndGlyphs">E.I</text>
+  </g>
+  <path fill="currentColor" d="M95 0 H205 V72 H172 V185 H205 V258 H172 V445 H95 Z"/>
+  <path fill="currentColor" fill-rule="evenodd" d="M552 0 H628 L720 445 H636 L616 355 H522 L500 445 H418 Z M588 118 L541 290 H604 Z"/>
+  <path fill="#e3a12f" fill-rule="evenodd" d="M222 0 H392 C468 0 503 50 503 112 C503 168 473 207 428 220 L536 445 H450 L352 228 H310 V445 H222 Z M310 76 V155 H383 C408 155 418 138 418 115 C418 92 406 76 383 76 Z"/>
+ </symbol>
+ <symbol id="wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.9 1 3.9.8.6-.1 1.9-.8 2.2-1.5s.3-1.3.2-1.5-.3-.3-.6-.4z"/></symbol>
+</svg>
+
+<header>
+ <div class="nav">
+  <a class="brand" href="#inicio" aria-label="FRA Consultoria, EI"><svg viewBox="0 0 720 450"><use href="#logo"/></svg></a>
+  <nav aria-label="Secções">
+   <a href="#servicos">Serviços</a>
+   <a href="#trabalhos">Trabalhos</a>
+   <a href="#opinioes">Opiniões</a>
+   <a href="#contacto">Contacto</a>
+   <a class="lang" href="en/index.html" hreflang="en" lang="en">EN</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero band" id="inicio">
+ <div class="wrap">
+  <div>
+   <h1>Pesquisa, dados e imagem profissional, com rigor</h1>
+   <p class="lead">Apoiamos estudantes, profissionais, organizações comunitárias e pequenos negócios em três frentes: trabalhos académicos, recolha e análise de dados, e a forma como se apresentam ao mercado.</p>
+   <div class="cta">
+    <a class="btn wa" href="https://wa.me/258821551460?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20FRA%20Consultoria."><svg><use href="#wa"/></svg>Falar no WhatsApp</a>
+    <a class="btn sec" href="#servicos">Ver serviços</a>
+   </div>
+   <p class="place">Atendimento em Maputo e Matola, presencial e à distância.</p>
+  </div>
+  <div class="fig" aria-hidden="true">
+   <svg viewBox="0 0 400 400">
+    <defs>
+     <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6b955"/><stop offset="1" stop-color="#c8952f"/></linearGradient>
+     <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#14384c"/><stop offset="1" stop-color="#0b2231"/></linearGradient>
+     <circle id="d" r="2.6"/>
+    </defs>
+    <path d="M40 20 L380 200 L40 380 L40 300 L230 200 L40 100 Z" fill="url(#g1)"/>
+    <path d="M40 112 L210 200 L40 288 Z" fill="url(#g2)" stroke="#e8f0f4" stroke-width="5" stroke-linejoin="round"/>
+    <g fill="#1b1404" opacity=".55" id="sp"></g>
+    <g fill="#dcaa45" id="sp2"></g>
+   </svg>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="servicos">
+ <div class="wrap">
+  <h2>Serviços</h2>
+  <p class="intro">Organizamos o trabalho em dois pilares. Cada serviço começa com uma conversa para perceber o que precisa e termina com uma entrega revista.</p>
+  <div class="pillars">
+   <article class="pillar"><h3>Pesquisa e dados</h3><p>Para estudantes de licenciatura e mestrado, pesquisadores e organizações da sociedade civil.</p><div id="p1"></div></article>
+   <article class="pillar"><h3>Imagem profissional e marketing</h3><p>Para quem procura emprego, quer ser encontrado no LinkedIn ou precisa de materiais para o seu negócio.</p><div id="p2"></div></article>
+  </div>
+  <div class="pledge">
+   <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#dcaa45"/><path d="M13 23 l6 6 l12 -14" stroke="#0e2a3b" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   <div><h3>O nosso compromisso académico</h3><p>Revemos, orientamos e ensinamos métodos. Não escrevemos teses, dissertações ou trabalhos em nome do estudante. A autoria e as decisões do trabalho continuam a ser suas, como exigem as normas de integridade das universidades.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="pacotes">
+ <div class="wrap">
+  <h2>Pacotes</h2>
+  <p class="intro">Cada pacote é ajustado ao seu caso. O preço é definido depois da consulta, de acordo com a extensão e o prazo do trabalho.</p>
+  <div class="tabs" role="tablist" aria-label="Pacotes" id="tabs"></div>
+  <div id="tbl" role="tabpanel"></div>
+  <p class="note">Preços sob consulta. A impressão e a produção gráfica não estão incluídas.</p>
+ </div>
+</section>
+
+<section class="band" id="trabalhos">
+ <div class="wrap">
+  <h2>Trabalhos realizados</h2>
+  <p class="intro">Alguns exemplos do que fazemos. Publicamos apenas trabalhos autorizados pelos clientes e sem dados pessoais.</p>
+  <div class="works" id="works"></div>
+ </div>
+</section>
+
+<section class="band alt" id="como-trabalhamos">
+ <div class="wrap">
+  <h2>Como trabalhamos</h2>
+  <ol class="steps">
+   <li><h3>Consulta</h3><p>Conversamos sobre o que precisa e em que prazo. A consulta tem uma taxa mínima de 1 000 MT.</p></li>
+   <li><h3>Proposta</h3><p>Recebe por escrito o âmbito do trabalho, o número de revisões, o prazo e o preço.</p></li>
+   <li><h3>Início</h3><p>O trabalho começa após o pagamento de 50% do valor acordado.</p></li>
+   <li><h3>Entrega</h3><p>Paga os restantes 50% na entrega do produto final, depois das revisões incluídas.</p></li>
+  </ol>
+  <div class="pay"><b>M-Pesa</b><span>84 51 51 460</span></div>
+ </div>
+</section>
+
+<section class="band" id="opinioes">
+ <div class="wrap">
+  <h2>Opiniões dos clientes</h2>
+  <p class="intro">Já trabalhou connosco? A sua opinião ajuda-nos a melhorar e ajuda outros clientes a decidir.</p>
+  <div class="fb">
+   <div class="quotes" id="quotes"></div>
+   <form id="fbf" novalidate style="background:var(--panel)">
+    <h3>Deixe a sua opinião</h3>
+    <label>Nome<input id="f-name" autocomplete="name" required></label>
+    <label>Serviço<select id="f-svc"></select></label>
+    <fieldset>
+     <legend>Avaliação</legend>
+     <div class="stars" id="stars"></div>
+    </fieldset>
+    <label>Comentário<textarea id="f-msg" required></textarea></label>
+    <label class="chk"><input type="checkbox" id="f-ok">Autorizo a publicação desta opinião no site, apenas com o meu primeiro nome.</label>
+    <p class="err" id="f-err" role="alert"></p>
+    <button class="btn wa" type="submit"><svg><use href="#wa"/></svg>Enviar pelo WhatsApp</button>
+    <p class="note" style="margin:0">A mensagem abre no WhatsApp, já preenchida, e só é enviada quando carregar em enviar.</p>
+   </form>
+  </div>
+ </div>
+</section>
+
+<section class="band contact" id="contacto">
+ <div class="wrap">
+  <div>
+   <h2>Fale connosco agora</h2>
+   <p style="margin-top:14px;max-width:30em">Envie-nos uma mensagem no WhatsApp e diga-nos o que precisa. Também pode ligar, escrever por email ou visitar-nos.</p>
+   <a class="btn wa" href="https://wa.me/258821551460?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20FRA%20Consultoria."><svg><use href="#wa"/></svg>Conversar no WhatsApp</a>
+  </div>
+  <div class="cards">
+   <a class="card" href="https://wa.me/258821551460">
+    <svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#0e2a3b"/><svg x="6" y="6" width="14" height="14" viewBox="0 0 32 32" color="#dcaa45"><use href="#wa"/></svg></svg>
+    <div><small>WhatsApp e chamadas</small><span>+258 82 155 1460</span></div>
+   </a>
+   <a class="card" href="mailto:fraconsultoria.ei@outlook.com">
+    <svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#0e2a3b"/><rect x="6.5" y="8.5" width="13" height="9" rx="1.5" fill="none" stroke="#dcaa45" stroke-width="1.8"/><path d="M7 9.5l6 4.5 6-4.5" fill="none" stroke="#dcaa45" stroke-width="1.8"/></svg>
+    <div><small>Email</small><span>fraconsultoria.ei@outlook.com</span></div>
+   </a>
+   <div class="card">
+    <svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#0e2a3b"/><path d="M13 6.5a4.5 4.5 0 0 1 4.5 4.5c0 3.4-4.5 8.5-4.5 8.5S8.5 14.4 8.5 11A4.5 4.5 0 0 1 13 6.5z" fill="#dcaa45"/><circle cx="13" cy="11" r="1.6" fill="#0e2a3b"/></svg>
+    <div><small>Endereço</small><span>Matola 700, Matola</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:24px">
+ <div class="wrap">
+  <svg viewBox="0 0 720 450" role="img" aria-label="FRA Consultoria, EI"><use href="#logo"/></svg>
+  <span>Maputo e Matola, Moçambique</span>
+ </div>
+</footer>
+
+<a class="float" href="https://wa.me/258821551460?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20FRA%20Consultoria." aria-label="Conversar no WhatsApp"><svg color="#fff"><use href="#wa"/></svg></a>
+
+<script>
+{
+const L={"p1": [["Revisão de teses e dissertações", "Revisão completa de trabalhos de licenciatura e mestrado: estrutura, argumento, correcção gramatical e estilo, com sugestões de melhoria."], ["Mentoria académica", "Orientação em sessões ao longo do projecto, da escolha do tema e da proposta até à metodologia, à análise e à defesa."], ["Recolha e análise de dados", "Criação de questionários e guiões de entrevista, recolha no terreno, análise e relatório. Pacote básico ou completo."], ["Projectos sociais e pesquisa", "Apoio a organizações comunitárias (OCBs) no desenho, implementação e avaliação de projectos e na realização de pesquisas sociais."]], "p2": [["Currículos e portefólios", "Currículos e portefólios com design actual, em português e inglês, que mostram as suas competências de forma clara."], ["Perfil no LinkedIn", "Revisão e optimização do perfil para aumentar a visibilidade junto de recrutadores e empregadores."], ["Materiais de marketing", "Posts para redes sociais, menus, cartões de visita e assinaturas de email com design personalizado."]], "th": ["Serviço", "O que inclui"], "pk": {"Currículos e LinkedIn": [["Currículo básico", "Design moderno, até 2 versões"], ["Currículo profissional", "Design personalizado, até 2 revisões, versões em português e inglês, carta de apresentação incluída"], ["Portefólio", "Design completo personalizado, até 20 páginas, 3 revisões"], ["Pacote currículo e portefólio", "Currículo profissional e portefólio"], ["Perfil básico no LinkedIn", "Revisão do perfil e sugestões de melhoria"], ["Perfil completo no LinkedIn", "Revisão, optimização completa e criação de conteúdo"]], "Suporte académico": [["Revisão de monografia de licenciatura", "Revisão completa, sugestões de melhoria, correcção gramatical e estilística"], ["Revisão de dissertação de mestrado", "Revisão completa, sugestões de melhoria, correcção gramatical e estilística"], ["Sessão única de mentoria", "Uma sessão de orientação sobre uma fase do projecto"], ["Pacote completo de mentoria", "Acompanhamento do projecto da proposta à defesa"]], "Dados e projectos sociais": [["Pacote básico de recolha de dados", "Instrumentos de recolha, análise básica e relatório preliminar"], ["Pacote completo de recolha e análise", "Instrumentos complexos, análise detalhada e relatório final"], ["Consultoria inicial para projectos sociais", "Sessão de 2 horas para definir o projecto e o plano de acção"], ["Implementação de projectos sociais", "Planificação detalhada, instrumentos de recolha e relatório resumido"], ["Pesquisa social", "Instrumentos, recolha, análise e relatório, em versão básica ou completa"]], "Marketing": [["Posts para redes sociais", "Design personalizado, até 3 revisões"], ["Menus", "Design personalizado, até 3 revisões"], ["Cartões de visita e assinatura de email", "Design personalizado"], ["Pacote completo de marketing", "Posts, menu, cartões de visita e assinatura de email"]]}, "works": [{"t": "Currículo profissional", "d": "Currículo bilingue com carta de apresentação."}, {"t": "Portefólio", "d": "Portefólio de apresentação de competências e projectos."}, {"t": "Relatório de pesquisa", "d": "Instrumentos de recolha, análise e relatório final."}, {"t": "Materiais de marketing", "d": "Posts, menus e cartões de visita para pequenos negócios."}], "soon": "Exemplo em preparação", "quotes": [], "empty": "Ainda não há opiniões publicadas. Se já trabalhou connosco, deixe a primeira ao lado.", "svcList": ["Currículo ou portefólio", "Perfil no LinkedIn", "Revisão de tese ou dissertação", "Mentoria académica", "Recolha e análise de dados", "Projecto social ou pesquisa", "Materiais de marketing"], "fErr": "Escreva o seu nome e o comentário antes de enviar.", "fHead": "Opinião sobre a FRA Consultoria", "fN": "Nome", "fS": "Serviço", "fR": "Avaliação", "fC": "Comentário", "fYes": "Autorizo a publicação no site.", "fNo": "Não autorizo a publicação."};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const svc=a=>a.map(([t,d])=>`<div class="svc"><h4>${t}</h4><p>${d}</p></div>`).join('');
+document.getElementById('p1').innerHTML=svc(L.p1);
+document.getElementById('p2').innerHTML=svc(L.p2);
+
+/* pacotes */
+const keys=Object.keys(L.pk),tabs=document.getElementById('tabs'),tbl=document.getElementById('tbl');
+tabs.innerHTML=keys.map((k,i)=>`<button type="button" role="tab" id="t${i}" aria-selected="${i===0}" tabindex="${i===0?0:-1}">${k}</button>`).join('');
+const show=i=>{
+ [...tabs.children].forEach((b,j)=>{b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1});
+ tbl.setAttribute('aria-labelledby','t'+i);
+ tbl.innerHTML=`<table class="stack"><thead><tr><th>${L.th[0]}</th><th>${L.th[1]}</th></tr></thead><tbody>${
+  L.pk[keys[i]].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')}</tbody></table>`;
+};
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show([...tabs.children].indexOf(b))});
+tabs.addEventListener('keydown',e=>{
+ const cur=[...tabs.children].findIndex(b=>b.getAttribute('aria-selected')==='true');
+ let n=cur;if(e.key==='ArrowRight')n=(cur+1)%keys.length;else if(e.key==='ArrowLeft')n=(cur-1+keys.length)%keys.length;else return;
+ e.preventDefault();show(n);tabs.children[n].focus();
+});
+show(0);
+
+/* trabalhos: para publicar um exemplo, acrescente img:"../assets/trabalhos/nome.jpg" e retire soon */
+const doc='<svg viewBox="0 0 60 76" aria-hidden="true"><rect x="2" y="2" width="56" height="72" rx="4" fill="#fff" stroke="#0e2a3b" stroke-width="3"/><rect x="10" y="12" width="26" height="6" fill="#dcaa45"/><rect x="10" y="26" width="40" height="3" fill="#0e2a3b" opacity=".5"/><rect x="10" y="34" width="40" height="3" fill="#0e2a3b" opacity=".5"/><rect x="10" y="42" width="30" height="3" fill="#0e2a3b" opacity=".5"/><path d="M10 64 L22 52 L30 58 L40 48 L50 58" fill="none" stroke="#dcaa45" stroke-width="3"/></svg>';
+document.getElementById('works').innerHTML=L.works.map(w=>`<article class="work"><div class="thumb">${w.img?`<img src="${esc(w.img)}" alt="${esc(w.t)}" loading="lazy">`:doc}</div><div class="t"><h3>${esc(w.t)}</h3><p>${esc(w.d)}</p>${w.img?'':`<span class="soon">${L.soon}</span>`}</div></article>`).join('');
+
+/* opiniões publicadas: só com autorização do cliente. Formato: {n:"Nome", s:"Serviço", r:5, t:"Texto"} */
+const Q=L.quotes;
+document.getElementById('quotes').innerHTML=Q.length?Q.map(q=>`<figure class="quote" style="margin:0"><div class="st" aria-label="${q.r}/5">${'★'.repeat(q.r)}${'☆'.repeat(5-q.r)}</div><p>${esc(q.t)}</p><small>${esc(q.n)}, ${esc(q.s)}</small></figure>`).join(''):`<div class="empty">${L.empty}</div>`;
+
+/* formulário de opinião: monta a mensagem e abre o WhatsApp */
+document.getElementById('f-svc').innerHTML=L.svcList.map(s=>`<option>${s}</option>`).join('');
+document.getElementById('stars').innerHTML=[5,4,3,2,1].map(n=>`<input type="radio" name="r" id="r${n}" value="${n}"${n===5?' checked':''}><label for="r${n}" title="${n}/5" aria-label="${n}/5">★</label>`).join('');
+document.getElementById('fbf').addEventListener('submit',e=>{
+ e.preventDefault();
+ const name=document.getElementById('f-name').value.trim(),msg=document.getElementById('f-msg').value.trim(),err=document.getElementById('f-err');
+ if(!name||!msg){err.textContent=L.fErr;return}
+ err.textContent='';
+ const r=document.querySelector('input[name=r]:checked').value;
+ const ok=document.getElementById('f-ok').checked?L.fYes:L.fNo;
+ const txt=`${L.fHead}\n${L.fN}: ${name}\n${L.fS}: ${document.getElementById('f-svc').value}\n${L.fR}: ${r}/5\n${L.fC}: ${msg}\n${ok}`;
+ const a=document.createElement('a');a.href='https://wa.me/258821551460?text='+encodeURIComponent(txt);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+});
+
+/* salpicos do triângulo, semente fixa */
+let s=7;const r=()=>(s=(s*16807)%2147483647)/2147483647;
+const inTri=(x,y,ax,ay,bx,by,cx,cy)=>{const d=(px,py,qx,qy,rx,ry)=>(px-rx)*(qy-ry)-(qx-rx)*(py-ry);const a=d(x,y,ax,ay,bx,by),b=d(x,y,bx,by,cx,cy),c=d(x,y,cx,cy,ax,ay);return !((a<0||b<0||c<0)&&(a>0||b>0||c>0))};
+let sp='',sp2='';
+for(let i=0;i<500;i++){const x=40+r()*340,y=20+r()*360;
+ if(inTri(x,y,40,20,380,200,40,380)&&!inTri(x,y,40,100,230,200,40,300)&&x>150&&r()>.35)sp+=`<use href="#d" x="${x.toFixed(1)}" y="${y.toFixed(1)}" opacity="${(.4+r()*.6).toFixed(2)}"/>`;}
+for(let i=0;i<160;i++){const x=40+r()*170,y=112+r()*176;
+ if(inTri(x,y,46,122,196,200,46,278)&&r()>.3)sp2+=`<use href="#d" x="${x.toFixed(1)}" y="${y.toFixed(1)}"/>`;}
+document.getElementById('sp').innerHTML=sp;document.getElementById('sp2').innerHTML=sp2;
+}
+</script>
+</body>
+</html>

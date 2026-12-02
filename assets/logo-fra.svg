@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" role="img" aria-label="FRA Consultoria, EI">
+  <g font-family="Oswald, 'Arial Narrow', sans-serif" font-weight="600" font-size="82" transform="translate(76 445) rotate(-90)">
+    <text x="0" y="0" fill="#111111" textLength="352" lengthAdjust="spacingAndGlyphs">CONSULTORIA</text>
+    <text x="362" y="0" fill="#e3a12f" textLength="83" lengthAdjust="spacingAndGlyphs">E.I</text>
+  </g>
+  <path fill="#111111" d="M95 0 H205 V72 H172 V185 H205 V258 H172 V445 H95 Z"/>
+  <path fill="#111111" fill-rule="evenodd" d="M552 0 H628 L720 445 H636 L616 355 H522 L500 445 H418 Z M588 118 L541 290 H604 Z"/>
+  <path fill="#e3a12f" fill-rule="evenodd" d="M222 0 H392 C468 0 503 50 503 112 C503 168 473 207 428 220 L536 445 H450 L352 228 H310 V445 H222 Z M310 76 V155 H383 C408 155 418 138 418 115 C418 92 406 76 383 76 Z"/>
+</svg>
