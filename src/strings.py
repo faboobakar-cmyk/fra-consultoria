@@ -4,7 +4,7 @@ WA = "+258 84 51 51 460"
 PT = dict(
 lang="pt-MZ", root="", other_href="en/index.html", other_lang="en", other_name="EN",
 meta="FRA Consultoria, EI. Pesquisa académica, recolha e análise de dados, projectos sociais e imagem profissional. Maputo e Matola.",
-nav_label="Secções", nav_services="Serviços", nav_works="Trabalhos", nav_feedback="Opiniões", nav_contact="Contacto",
+nav_label="Secções", nav_services="Serviços", nav_works="Trabalhos", nav_feedback="Opiniões", nav_contact="Contacto", nav_menu="Menu", to_top="Voltar ao topo",
 hero_title="Pesquisa, dados e imagem profissional, com rigor",
 hero_lead="Apoiamos estudantes, profissionais, organizações comunitárias e pequenos negócios em três frentes: trabalhos académicos, recolha e análise de dados, e a forma como se apresentam ao mercado.",
 wa_text="Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20FRA%20Consultoria.",
@@ -83,7 +83,7 @@ data=dict(
 EN = dict(
 lang="en", root="../", other_href="../index.html", other_lang="pt", other_name="PT",
 meta="FRA Consultoria, EI. Academic research support, data collection and analysis, social projects and professional image. Maputo and Matola, Mozambique.",
-nav_label="Sections", nav_services="Services", nav_works="Our work", nav_feedback="Reviews", nav_contact="Contact",
+nav_label="Sections", nav_services="Services", nav_works="Our work", nav_feedback="Reviews", nav_contact="Contact", nav_menu="Menu", to_top="Back to top",
 hero_title="Research, data and professional image, done with rigour",
 hero_lead="We support students, professionals, community organisations and small businesses in three areas: academic work, data collection and analysis, and how they present themselves to the market.",
 wa_text="Hello%2C%20I%20would%20like%20to%20know%20more%20about%20FRA%20Consultoria%27s%20services.",
